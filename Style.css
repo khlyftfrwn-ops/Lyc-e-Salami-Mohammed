@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f6ff;
+    color: #222;
+}
+
+/* العنوان الرئيسي */
+h1 {
+    background: linear-gradient(to left, #004aad, #00a8ff);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin: 0;
+    font-size: 32px;
+}
+
+/* العناوين */
+h2 {
+    color: #004aad;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* النصوص */
+p {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* الخط الفاصل */
+hr {
+    border: none;
+    height: 2px;
+    background: #ddd;
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* القوائم */
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+ul li {
+    background: white;
+    margin: 8px auto;
+    padding: 10px;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* التداخل في القوائم */
+ul ul li {
+    background: #e9f2ff;
+    width: 50%;
+}
+
+/* التأثير عند المرور */
+ul li:hover {
+    background: #d6e6ff;
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+/* التذييل */
+footer, p:last-of-type {
+    text-align: center;
+    background: #004aad;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
